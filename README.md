@@ -1,4 +1,4 @@
-# Algorytm-rozpoznawania-twarzy-metod-Eigenfaces
+# Eigenface-recognition-MATLAB
 Aplikacja implementuje system rozpoznawania twarzy metodą "eigenfaces". Metoda ta jest pobieżnie opisana w samym skrypcie, 
 dłuższy opis można przeczytać w poniższych artykułach (na nich bazowałem swoją implementacje):
 - https://www.researchgate.net/publication/260880521_Face_Recognition_Using_Eigenface_Approach
